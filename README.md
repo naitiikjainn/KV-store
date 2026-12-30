@@ -77,7 +77,7 @@ clang++ --version # need 14+
 ### Quick build (recommended)
 
 ```bash
-git clone https://github.com/Abiji-2020/KV-store.git
+git clone https://github.com/naitiikjainn/KV-store.git
 cd KV-store
 make all
 ```
@@ -349,4 +349,4 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ## 👤 Author
 
-**Abinand P** — [github.com/Abiji-2020](https://github.com/Abiji-2020)
+**Abinand P** — [github.com/naitiikjainn](https://github.com/naitiikjainn)
